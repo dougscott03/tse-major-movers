@@ -1,0 +1,249 @@
+Ticker,Name,Sources
+1332.T,Nissui Corporation,Nikkei225
+1605.T,Inpex Corp.,EWJ+Nikkei225
+1721.T,Comsys Holdings Corp.,Nikkei225
+1801.T,Taisei Corp.,EWJ+Nikkei225
+1802.T,Obayashi Corp.,EWJ+Nikkei225
+1803.T,Shimizu Corp.,EWJ+Nikkei225
+1808.T,Haseko Corp.,Nikkei225
+1812.T,Kajima Corp.,EWJ+Nikkei225
+1925.T,"Daiwa House Industry Co., Ltd.",EWJ+Nikkei225
+1928.T,"Sekisui House, Ltd.",EWJ+Nikkei225
+1963.T,JGC Corporation,Nikkei225
+2002.T,Nisshin Seifun Group Inc.,Nikkei225
+2269.T,"Meiji Holdings Company, Limited",Nikkei225
+2282.T,NH Foods Ltd.,Nikkei225
+2413.T,M3 Inc.,Nikkei225
+2432.T,"Dena Co., Ltd.",Nikkei225
+2501.T,Sapporo Holdings Ltd.,Nikkei225
+2502.T,"Asahi Group Holdings, Ltd.",EWJ+Nikkei225
+2503.T,"Kirin Holdings Co, Ltd",EWJ+Nikkei225
+2587.T,SUNTORY BEVERAGE & FOOD LTD,EWJ
+2768.T,Sojitz Corp.,Nikkei225
+2801.T,Kikkoman Corp.,EWJ+Nikkei225
+2802.T,"Ajinomoto Co., Inc.",EWJ+Nikkei225
+285A.T,Kioxia Holdings Corp.,EWJ+Nikkei225
+2871.T,Nichirei Corp.,Nikkei225
+2914.T,Japan Tobacco Inc.,EWJ+Nikkei225
+3003.T,HULIC,EWJ
+3086.T,"J. Front Retailing Co., Ltd.",Nikkei225
+3092.T,"ZOZO Co., Ltd",Nikkei225
+3099.T,Isetan Mitsukoshi Holdings Ltd.,Nikkei225
+3289.T,Tokyu Land Corp.,Nikkei225
+3382.T,"Seven & I Holdings Co., Ltd.",EWJ+Nikkei225
+3401.T,Teijin Ltd.,Nikkei225
+3402.T,"Toray Industries, Inc.",EWJ+Nikkei225
+3405.T,"Kuraray Co., Ltd.",Nikkei225
+3407.T,Asahi Kasei Corp.,EWJ+Nikkei225
+3436.T,SUMCO Corp.,Nikkei225
+3659.T,"Nexon Co., Ltd.",EWJ+Nikkei225
+3697.T,SHIFT Inc.,Nikkei225
+3861.T,Oji Holdings Corporation,Nikkei225
+4004.T,Resonac Corp.,EWJ+Nikkei225
+4005.T,"Sumitomo Chemical Co., Ltd.",Nikkei225
+4021.T,"Nissan Chemical Industries, Ltd.",Nikkei225
+4042.T,Tosoh Corp.,Nikkei225
+4043.T,Tokuyama Corporation,Nikkei225
+4061.T,"Denka Co., Ltd.",Nikkei225
+4062.T,IBIDEN LTD,EWJ
+4063.T,"Shin-Etsu Chemical Co., Ltd.",EWJ+Nikkei225
+4091.T,NIPPON SANSO HOLDINGS,EWJ
+4151.T,"Kyowa Hakko Kirin Co., Ltd.",EWJ+Nikkei225
+4183.T,"Mitsui Chemicals, Inc.",Nikkei225
+4188.T,Mitsubishi Chemical Holdings Corp.,EWJ+Nikkei225
+4208.T,"Ube Industries, Ltd.",Nikkei225
+4307.T,Nomura Research Institute Ltd.,EWJ+Nikkei225
+4324.T,Dentsu Inc.,Nikkei225
+4385.T,Mercari Inc.,Nikkei225
+4452.T,Kao Corp.,EWJ+Nikkei225
+4502.T,Takeda Pharmaceutical Company Limited,EWJ+Nikkei225
+4503.T,Astellas Pharma Inc.,EWJ+Nikkei225
+4506.T,"Sumitomo Dainippon Pharma Co., Ltd.",Nikkei225
+4507.T,"Shionogi & Co., Ltd.",EWJ+Nikkei225
+4519.T,"Chugai Pharmaceutical Co., Ltd.",EWJ+Nikkei225
+4523.T,"Eisai Co., Ltd.",EWJ+Nikkei225
+4543.T,Terumo Corp.,EWJ+Nikkei225
+4568.T,"Daiichi Sankyo Company, Limited",EWJ+Nikkei225
+4578.T,"Otsuka Holdings Co., Ltd.",EWJ+Nikkei225
+4612.T,NIPPON PAINT HOLDINGS,EWJ
+4661.T,"Oriental Land Co., Ltd.",EWJ+Nikkei225
+4684.T,OBIC LTD,EWJ
+4689.T,LY Corporation,EWJ+Nikkei225
+4704.T,Trend Micro Inc.,Nikkei225
+4751.T,CyberAgent Inc.,Nikkei225
+4755.T,Rakuten Inc.,EWJ+Nikkei225
+4768.T,OTSUKA CORP,EWJ
+4901.T,Fujifilm Holdings Corp.,EWJ+Nikkei225
+4902.T,"Konica Minolta Holdings, Inc.",Nikkei225
+4911.T,"Shiseido Co., Ltd.",EWJ+Nikkei225
+5016.T,JX ADVANCED METALS CORP,EWJ
+5019.T,"Idemitsu Kosan Co., Ltd",EWJ+Nikkei225
+5020.T,Eneos Holdings,EWJ+Nikkei225
+5101.T,"The Yokohama Rubber Co., Ltd.",Nikkei225
+5108.T,Bridgestone Corp.,EWJ+Nikkei225
+5201.T,AGC Inc.,EWJ+Nikkei225
+5214.T,"Nippon Electric Glass Co., Ltd.",Nikkei225
+5233.T,Taiheiyo Cement Corp.,Nikkei225
+5301.T,"Tokai Carbon Co., Ltd.",Nikkei225
+5332.T,Toto Ltd.,Nikkei225
+5333.T,"NGK Insulators, Ltd.",Nikkei225
+5401.T,Nippon Steel Corp.,EWJ+Nikkei225
+5406.T,"Kobe Steel, Ltd.",Nikkei225
+5411.T,"JFE Holdings, Inc.",Nikkei225
+543A.T,Archion Corp.,Nikkei225
+5631.T,"The Japan Steel Works, Ltd.",Nikkei225
+5706.T,"Mitsui Mining & Smelting Co., Ltd.",EWJ+Nikkei225
+5711.T,Mitsubishi Materials Corp.,Nikkei225
+5713.T,"Sumitomo Metal Mining Co., Ltd.",EWJ+Nikkei225
+5714.T,"Dowa Holdings Co., Ltd.",Nikkei225
+5801.T,"The Furukawa Electric Co., Ltd.",EWJ+Nikkei225
+5802.T,"Sumitomo Electric Industries, Ltd.",EWJ+Nikkei225
+5803.T,Fujikura Ltd.,EWJ+Nikkei225
+5831.T,Shizuoka Financial Group,Nikkei225
+6098.T,"Recruit Holdings Co., Ltd.",EWJ+Nikkei225
+6103.T,"Okuma Holdings, Inc.",Nikkei225
+6113.T,Amada Co. Ltd.,Nikkei225
+6146.T,Disco Corporation Ltd.,EWJ+Nikkei225
+6178.T,"Japan Post Holdings Co., Ltd.",EWJ+Nikkei225
+6273.T,SMC Corporation,EWJ+Nikkei225
+6301.T,Komatsu Ltd.,EWJ+Nikkei225
+6302.T,"Sumitomo Heavy Industries, Ltd.",Nikkei225
+6305.T,"Hitachi Construction Machinery Co., Ltd.",Nikkei225
+6326.T,Kubota Corp.,EWJ+Nikkei225
+6361.T,Ebara Corp.,EWJ+Nikkei225
+6367.T,"Daikin Industries, Ltd.",EWJ+Nikkei225
+6383.T,DAIFUKU,EWJ
+6471.T,NSK Ltd.,Nikkei225
+6472.T,NTN Corp.,Nikkei225
+6473.T,JTEKT Corp.,Nikkei225
+6479.T,"MinebeaMitsumi, Inc.",EWJ+Nikkei225
+6501.T,"Hitachi, Ltd.",EWJ+Nikkei225
+6503.T,Mitsubishi Electric Corp.,EWJ+Nikkei225
+6504.T,"Fuji Electric Co., Ltd.",EWJ+Nikkei225
+6506.T,"Yaskawa Electric Corporation, Limited",Nikkei225
+6525.T,KOKUSAI ELECTRIC,EWJ
+6526.T,Socionext Inc.,Nikkei225
+6532.T,Baycurrent Inc.,Nikkei225
+6586.T,MAKITA,EWJ
+6594.T,Nidec,EWJ+Nikkei225
+6645.T,Omron Corp.,Nikkei225
+6701.T,NEC Corp.,EWJ+Nikkei225
+6702.T,Fujitsu Ltd.,EWJ+Nikkei225
+6723.T,Renesas Electronics,EWJ+Nikkei225
+6724.T,Seiko Epson Corp.,Nikkei225
+6752.T,Panasonic Corp.,EWJ+Nikkei225
+6753.T,Sharp Corporation,Nikkei225
+6758.T,Sony Corp.,EWJ+Nikkei225
+6762.T,TDK Corp.,EWJ+Nikkei225
+6770.T,"Alps Alpine Co., Ltd.",Nikkei225
+6841.T,Yokogawa Electric Corp.,EWJ+Nikkei225
+6857.T,Advantest Corp.,EWJ+Nikkei225
+6861.T,Keyence Corp.,EWJ+Nikkei225
+6902.T,Denso Corp.,EWJ+Nikkei225
+6920.T,Lasertec,EWJ+Nikkei225
+6954.T,FANUC Corp.,EWJ+Nikkei225
+6963.T,"Rohm Co., Ltd.",Nikkei225
+6971.T,Kyocera Corp.,EWJ+Nikkei225
+6976.T,"Taiyo Yuden Co., Ltd.",Nikkei225
+6981.T,"Murata Manufacturing Co., Ltd.",EWJ+Nikkei225
+6988.T,Nitto Denko,EWJ+Nikkei225
+7004.T,Kanadevia Corp.,Nikkei225
+7011.T,"Mitsubishi Heavy Industries, Ltd.",EWJ+Nikkei225
+7012.T,"Kawasaki Heavy Industries, Ltd.",EWJ+Nikkei225
+7013.T,IHI Corp.,EWJ+Nikkei225
+7181.T,JAPAN POST INSURANCE LTD,EWJ
+7182.T,JAPAN POST BANK LTD,EWJ
+7186.T,Yokohama Financial Group,EWJ+Nikkei225
+7201.T,"Nissan Motor Co., Ltd.",Nikkei225
+7202.T,Isuzu Motors Ltd.,EWJ+Nikkei225
+7203.T,Toyota Motor Corp.,EWJ+Nikkei225
+7211.T,Mitsubishi Motors Corp.,Nikkei225
+7259.T,AISIN,EWJ
+7261.T,Mazda Motor Corp.,Nikkei225
+7267.T,"Honda Motor Co., Ltd.",EWJ+Nikkei225
+7269.T,Suzuki Motor Corp.,EWJ+Nikkei225
+7270.T,Subaru Corp.,EWJ+Nikkei225
+7272.T,"Yamaha Motor Company, Ltd.",EWJ+Nikkei225
+7309.T,SHIMANO INC,EWJ
+7453.T,"Muji Co., Ltd",EWJ+Nikkei225
+7532.T,Pan Pacific International Holdings Corp.,EWJ+Nikkei225
+7550.T,ZENSHO HOLDINGS,EWJ
+7731.T,Nikon Corp.,Nikkei225
+7733.T,Olympus Corp.,EWJ+Nikkei225
+7735.T,SCREEN Holdings,EWJ+Nikkei225
+7741.T,Hoya Corporation,EWJ+Nikkei225
+7751.T,Canon Inc.,EWJ+Nikkei225
+7752.T,"Ricoh Co., Ltd.",Nikkei225
+7832.T,"Bandai Namco Holdings, Inc.",EWJ+Nikkei225
+7911.T,"Toppan Printing Co., Ltd.",EWJ+Nikkei225
+7912.T,"Dai Nippon Printing Co., Ltd.",EWJ+Nikkei225
+7936.T,ASICS,EWJ
+7951.T,Yamaha Corporation,Nikkei225
+7974.T,"Nintendo Co., Ltd.",EWJ+Nikkei225
+8001.T,Itochu Corp.,EWJ+Nikkei225
+8002.T,Marubeni Corp.,EWJ+Nikkei225
+8015.T,Toyota Tsusho Corp.,EWJ+Nikkei225
+8031.T,"Mitsui & Co., Ltd.",EWJ+Nikkei225
+8035.T,Tokyo Electron Ltd.,EWJ+Nikkei225
+8053.T,Sumitomo Corp.,EWJ+Nikkei225
+8058.T,Mitsubishi Corp.,EWJ+Nikkei225
+8113.T,UNICHARM,EWJ
+8136.T,SANRIO,EWJ
+8233.T,"Takashimaya Co., Ltd.",Nikkei225
+8252.T,"Marui Group Co., Ltd.",Nikkei225
+8253.T,"Credit Saison Co., Ltd.",Nikkei225
+8267.T,"Aeon Co., Ltd.",EWJ+Nikkei225
+8304.T,"Aozora Bank, Ltd.",Nikkei225
+8306.T,"Mitsubishi UFJ Financial Group, Inc.",EWJ+Nikkei225
+8308.T,"Resona Holdings, Inc.",EWJ+Nikkei225
+8309.T,"Sumitomo Mitsui Trust Holdings, Inc.",EWJ+Nikkei225
+8316.T,"Sumitomo Mitsui Financial Group, Inc.",EWJ+Nikkei225
+8331.T,"The Chiba Bank, Ltd.",EWJ+Nikkei225
+8354.T,"Fukuoka Financial Group, Inc.",Nikkei225
+8411.T,"Mizuho Financial Group, Inc.",EWJ+Nikkei225
+8473.T,SBI HOLDINGS INC,EWJ
+8591.T,Orix Co.,EWJ+Nikkei225
+8593.T,MITSUBISHI HC CAPITAL INC,EWJ
+8601.T,Daiwa Securities Group Inc.,EWJ+Nikkei225
+8604.T,"Nomura Holdings, Inc.",EWJ+Nikkei225
+8630.T,"Sompo Holdings, Inc.",EWJ+Nikkei225
+8697.T,Japan Exchange Group Inc.,EWJ+Nikkei225
+8725.T,"MS&AD Insurance Group, Inc.",EWJ+Nikkei225
+8750.T,"Dai-ichi Life Insurance Company, Limited",EWJ+Nikkei225
+8766.T,"Tokio Marine Holdings, Inc.",EWJ+Nikkei225
+8795.T,"T&D Holdings, Inc.",EWJ+Nikkei225
+8801.T,"Mitsui Fudosan Co., Ltd",EWJ+Nikkei225
+8802.T,"Mitsubishi Estate Co., Ltd.",EWJ+Nikkei225
+8804.T,"Tokyo Tatemono Co., Ltd.",Nikkei225
+8830.T,"Sumitomo Realty & Development Co., Ltd.",EWJ+Nikkei225
+9001.T,"Tobu Railway Co., Ltd.",Nikkei225
+9005.T,Tokyu Corp.,Nikkei225
+9007.T,"Odakyu Electric Railway Co., Ltd.",Nikkei225
+9008.T,Keio Corp.,Nikkei225
+9009.T,"Keisei Electric Railway Co., Ltd.",Nikkei225
+9020.T,East Japan Railway Company,EWJ+Nikkei225
+9021.T,West Japan Railway Company,EWJ+Nikkei225
+9022.T,Central Japan Railway Company,EWJ+Nikkei225
+9064.T,"Yamato Holdings Co., Ltd.",Nikkei225
+9101.T,Nippon Yusen K.K.,EWJ+Nikkei225
+9104.T,"Mitsui O.S.K. Lines, Ltd.",EWJ+Nikkei225
+9107.T,"Kawasaki Kisen Kaisha, Ltd.",EWJ+Nikkei225
+9147.T,Nippon Express Holdings Inc.,Nikkei225
+9201.T,"Japan Airlines Co., Ltd.",Nikkei225
+9202.T,ANA Holdings Inc.,Nikkei225
+9432.T,Nippon Telegraph & Telephone Corp.,EWJ+Nikkei225
+9433.T,KDDI Corp.,EWJ+Nikkei225
+9434.T,SoftBank Corp.,EWJ+Nikkei225
+9435.T,HIKARI TSUSHIN INC,EWJ
+9501.T,"Tokyo Electric Power Company Holdings, Incorporated",Nikkei225
+9502.T,"Chubu Electric Power Co., Inc.",EWJ+Nikkei225
+9503.T,"The Kansai Electric Power Co., Inc.",EWJ+Nikkei225
+9531.T,"Tokyo Gas Co., Ltd.",EWJ+Nikkei225
+9532.T,"Osaka Gas Co., Ltd.",EWJ+Nikkei225
+9602.T,"Toho Co., Ltd.",EWJ+Nikkei225
+9697.T,CAPCOM LTD,EWJ
+9735.T,"Secom Co., Ltd.",EWJ+Nikkei225
+9766.T,Konami Corp.,EWJ+Nikkei225
+9843.T,"Nitori Holdings Co., Ltd.",EWJ+Nikkei225
+9983.T,"Fast Retailing Co., Ltd.",EWJ+Nikkei225
+9984.T,SoftBank Group Corp.,EWJ+Nikkei225

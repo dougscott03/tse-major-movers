@@ -1,0 +1,48 @@
+name: Daily TSE Major Movers
+
+on:
+  schedule:
+    # 07:15 UTC = 16:15 JST (45m after 15:30 JST close) / 02:15 EST / 03:15 EDT
+    - cron: "15 7 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-movers:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run fetch_movers.py
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python fetch_movers.py --require-today
+          else
+            python fetch_movers.py
+          fi
+
+      - name: Commit updated latest_movers.md
+        run: |
+          if [ -f latest_movers.md ]; then
+            git add latest_movers.md
+          fi
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update latest_movers.md ($(date -u +'%Y-%m-%d'))"
+          git push
