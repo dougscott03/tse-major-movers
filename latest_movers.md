@@ -2,8 +2,8 @@
 
 **Session Date (TSE):** 2026-12-21
 
-- **Generated (JST):** 2026-12-22 00:36 JST
-- **Generated (ET):** 2026-12-21 10:36 EST
+- **Generated (JST):** 2026-12-22 01:00 JST
+- **Generated (ET):** 2026-12-21 11:00 EST
 - **Universe:** 248 unique TSE tickers (EWJ + Nikkei 225)
 - **Included:** 248 | **Stale:** 0 | **Missing/Delisted:** 0
 - **5m Intraday Fallback:** 248 ticker(s) filled from final 5m bar (`1d` Close was `NaN`)
