@@ -1,48 +1,48 @@
 # TSE Major Movers
 
-**Session Date (TSE):** 2026-12-22
+**Session Date (TSE):** 2026-12-23
 
-- **Generated (JST):** 2026-12-22 23:59 JST
-- **Generated (ET):** 2026-12-22 09:59 EST
+- **Generated (JST):** 2026-12-23 23:53 JST
+- **Generated (ET):** 2026-12-23 09:53 EST
 - **Universe:** 248 unique TSE tickers (EWJ + Nikkei 225)
-- **Included:** 248 | **Stale:** 0 | **Missing/Delisted:** 0
+- **Included:** 247 | **Stale:** 0 | **Missing/Delisted:** 1
 
 ## Top 15 Gainers
 
 | Rank | Ticker | Company Name | Close (JPY) | % Change |
 | ---: | :--- | :--- | ---: | ---: |
-| 1 | `4901.T` | Fujifilm Holdings Corp. | 4,223.00 | +5.26% |
-| 2 | `8802.T` | Mitsubishi Estate Co., Ltd. | 4,328.00 | +4.79% |
-| 3 | `7267.T` | Honda Motor Co., Ltd. | 1,933.50 | +4.63% |
-| 4 | `7270.T` | Subaru Corp. | 2,898.50 | +3.94% |
-| 5 | `8804.T` | Tokyo Tatemono Co., Ltd. | 3,539.00 | +3.90% |
-| 6 | `8801.T` | Mitsui Fudosan Co., Ltd | 1,624.50 | +3.90% |
-| 7 | `1801.T` | Taisei Corp. | 12,750.00 | +3.87% |
-| 8 | `7203.T` | Toyota Motor Corp. | 3,573.00 | +3.87% |
-| 9 | `8830.T` | Sumitomo Realty & Development Co., Ltd. | 3,688.00 | +3.74% |
-| 10 | `7201.T` | Nissan Motor Co., Ltd. | 252.30 | +3.61% |
-| 11 | `4506.T` | Sumitomo Dainippon Pharma Co., Ltd. | 1,838.00 | +3.55% |
-| 12 | `7269.T` | Suzuki Motor Corp. | 2,222.00 | +3.35% |
-| 13 | `7211.T` | Mitsubishi Motors Corp. | 290.50 | +3.34% |
-| 14 | `3289.T` | Tokyu Land Corp. | 1,231.00 | +3.06% |
-| 15 | `6503.T` | Mitsubishi Electric Corp. | 5,303.00 | +3.05% |
+| 1 | `4543.T` | Terumo Corp. | 2,712.50 | +2.79% |
+| 2 | `1963.T` | JGC Corporation | 2,322.00 | +2.56% |
+| 3 | `7261.T` | Mazda Motor Corp. | 1,061.50 | +2.07% |
+| 4 | `7211.T` | Mitsubishi Motors Corp. | 296.30 | +2.00% |
+| 5 | `5019.T` | Idemitsu Kosan Co., Ltd | 1,140.00 | +1.88% |
+| 6 | `9107.T` | Kawasaki Kisen Kaisha, Ltd. | 3,241.00 | +1.76% |
+| 7 | `1605.T` | Inpex Corp. | 3,382.00 | +1.68% |
+| 8 | `2413.T` | M3 Inc. | 1,650.00 | +1.63% |
+| 9 | `6473.T` | JTEKT Corp. | 2,269.00 | +1.52% |
+| 10 | `5714.T` | Dowa Holdings Co., Ltd. | 7,805.00 | +1.44% |
+| 11 | `5020.T` | Eneos Holdings | 1,222.00 | +1.37% |
+| 12 | `7201.T` | Nissan Motor Co., Ltd. | 255.60 | +1.31% |
+| 13 | `9101.T` | Nippon Yusen K.K. | 6,979.00 | +1.14% |
+| 14 | `9104.T` | Mitsui O.S.K. Lines, Ltd. | 7,073.00 | +1.09% |
+| 15 | `6302.T` | Sumitomo Heavy Industries, Ltd. | 5,501.00 | +1.08% |
 
 ## Top 15 Losers
 
 | Rank | Ticker | Company Name | Close (JPY) | % Change |
 | ---: | :--- | :--- | ---: | ---: |
-| 1 | `4062.T` | IBIDEN LTD | 5,636.00 | -5.28% |
-| 2 | `4004.T` | Resonac Corp. | 14,365.00 | -3.98% |
-| 3 | `7735.T` | SCREEN Holdings | 7,363.00 | -3.68% |
-| 4 | `6857.T` | Advantest Corp. | 28,885.00 | -3.64% |
-| 5 | `5801.T` | The Furukawa Electric Co., Ltd. | 2,083.50 | -3.61% |
-| 6 | `8035.T` | Tokyo Electron Ltd. | 8,270.00 | -3.22% |
-| 7 | `4091.T` | NIPPON SANSO HOLDINGS | 6,104.00 | -3.02% |
-| 8 | `6361.T` | Ebara Corp. | 3,706.00 | -2.86% |
-| 9 | `5713.T` | Sumitomo Metal Mining Co., Ltd. | 6,008.00 | -2.81% |
-| 10 | `5016.T` | JX ADVANCED METALS CORP | 1,912.00 | -2.80% |
-| 11 | `6963.T` | Rohm Co., Ltd. | 3,112.00 | -2.78% |
-| 12 | `5803.T` | Fujikura Ltd. | 2,403.00 | -2.71% |
-| 13 | `6146.T` | Disco Corporation Ltd. | 46,310.00 | -2.69% |
-| 14 | `3436.T` | SUMCO Corp. | 2,309.50 | -2.68% |
-| 15 | `6920.T` | Lasertec | 39,250.00 | -2.61% |
+| 1 | `6857.T` | Advantest Corp. | 27,155.00 | -5.99% |
+| 2 | `6920.T` | Lasertec | 37,900.00 | -3.44% |
+| 3 | `6526.T` | Socionext Inc. | 1,874.50 | -3.38% |
+| 4 | `6525.T` | KOKUSAI ELECTRIC | 4,860.00 | -3.11% |
+| 5 | `6981.T` | Murata Manufacturing Co., Ltd. | 5,311.00 | -3.01% |
+| 6 | `5801.T` | The Furukawa Electric Co., Ltd. | 2,025.00 | -2.81% |
+| 7 | `6146.T` | Disco Corporation Ltd. | 45,110.00 | -2.59% |
+| 8 | `8035.T` | Tokyo Electron Ltd. | 8,061.00 | -2.53% |
+| 9 | `4091.T` | NIPPON SANSO HOLDINGS | 5,950.00 | -2.52% |
+| 10 | `6532.T` | Baycurrent Inc. | 15,055.00 | -2.43% |
+| 11 | `6383.T` | DAIFUKU | 4,675.00 | -2.11% |
+| 12 | `7735.T` | SCREEN Holdings | 7,210.00 | -2.08% |
+| 13 | `6594.T` | Nidec | 2,085.00 | -2.07% |
+| 14 | `4612.T` | NIPPON PAINT HOLDINGS | 1,501.50 | -2.05% |
+| 15 | `9766.T` | Konami Corp. | 31,940.00 | -2.02% |
