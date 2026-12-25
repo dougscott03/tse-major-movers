@@ -1,48 +1,48 @@
 # TSE Major Movers
 
-**Session Date (TSE):** 2026-12-24
+**Session Date (TSE):** 2026-12-25
 
-- **Generated (JST):** 2026-12-24 23:50 JST
-- **Generated (ET):** 2026-12-24 09:50 EST
+- **Generated (JST):** 2026-12-25 23:46 JST
+- **Generated (ET):** 2026-12-25 09:46 EST
 - **Universe:** 248 unique TSE tickers (EWJ + Nikkei 225)
-- **Included:** 248 | **Stale:** 0 | **Missing/Delisted:** 0
+- **Included:** 247 | **Stale:** 0 | **Missing/Delisted:** 1
 
 ## Top 15 Gainers
 
 | Rank | Ticker | Company Name | Close (JPY) | % Change |
 | ---: | :--- | :--- | ---: | ---: |
-| 1 | `7201.T` | Nissan Motor Co., Ltd. | 288.20 | +12.75% |
-| 2 | `6479.T` | MinebeaMitsumi, Inc. | 3,807.00 | +8.12% |
-| 3 | `7211.T` | Mitsubishi Motors Corp. | 317.20 | +7.05% |
-| 4 | `6762.T` | TDK Corp. | 2,662.50 | +4.76% |
-| 5 | `7259.T` | AISIN | 2,470.00 | +4.07% |
-| 6 | `6506.T` | Yaskawa Electric Corporation, Limited | 4,541.00 | +4.01% |
-| 7 | `3697.T` | SHIFT Inc. | 1,301.00 | +3.87% |
-| 8 | `4091.T` | NIPPON SANSO HOLDINGS | 6,161.00 | +3.55% |
-| 9 | `6594.T` | Nidec | 2,157.00 | +3.45% |
-| 10 | `6954.T` | FANUC Corp. | 6,232.00 | +3.28% |
-| 11 | `6963.T` | Rohm Co., Ltd. | 3,215.00 | +2.98% |
-| 12 | `6471.T` | NSK Ltd. | 1,096.00 | +2.96% |
-| 13 | `6701.T` | NEC Corp. | 5,875.00 | +2.87% |
-| 14 | `7261.T` | Mazda Motor Corp. | 1,090.00 | +2.68% |
-| 15 | `6473.T` | JTEKT Corp. | 2,328.00 | +2.60% |
+| 1 | `3697.T` | SHIFT Inc. | 1,342.00 | +3.15% |
+| 2 | `4307.T` | Nomura Research Institute Ltd. | 7,633.00 | +2.98% |
+| 3 | `2768.T` | Sojitz Corp. | 5,286.00 | +2.94% |
+| 4 | `4684.T` | OBIC LTD | 6,916.00 | +2.35% |
+| 5 | `6532.T` | Baycurrent Inc. | 15,650.00 | +1.92% |
+| 6 | `6702.T` | Fujitsu Ltd. | 4,195.00 | +1.72% |
+| 7 | `4768.T` | OTSUKA CORP | 4,264.00 | +1.52% |
+| 8 | `2914.T` | Japan Tobacco Inc. | 6,143.00 | +1.52% |
+| 9 | `4704.T` | Trend Micro Inc. | 8,309.00 | +1.48% |
+| 10 | `1332.T` | Nissui Corporation | 1,151.00 | +1.45% |
+| 11 | `4543.T` | Terumo Corp. | 2,777.50 | +1.42% |
+| 12 | `8725.T` | MS&AD Insurance Group, Inc. | 5,250.00 | +1.35% |
+| 13 | `7974.T` | Nintendo Co., Ltd. | 9,452.00 | +1.31% |
+| 14 | `6701.T` | NEC Corp. | 5,951.00 | +1.29% |
+| 15 | `4043.T` | Tokuyama Corporation | 3,918.00 | +1.16% |
 
 ## Top 15 Losers
 
 | Rank | Ticker | Company Name | Close (JPY) | % Change |
 | ---: | :--- | :--- | ---: | ---: |
-| 1 | `7267.T` | Honda Motor Co., Ltd. | 1,874.50 | -3.15% |
-| 2 | `285A.T` | Kioxia Holdings Corp. | 8,920.00 | -2.94% |
-| 3 | `7203.T` | Toyota Motor Corp. | 3,551.00 | -1.22% |
-| 4 | `3086.T` | J. Front Retailing Co., Ltd. | 2,896.00 | -1.18% |
-| 5 | `7011.T` | Mitsubishi Heavy Industries, Ltd. | 3,452.00 | -1.17% |
-| 6 | `8031.T` | Mitsui & Co., Ltd. | 4,770.00 | -1.16% |
-| 7 | `4578.T` | Otsuka Holdings Co., Ltd. | 12,250.00 | -1.13% |
-| 8 | `9532.T` | Osaka Gas Co., Ltd. | 6,132.00 | -1.10% |
-| 9 | `9531.T` | Tokyo Gas Co., Ltd. | 7,087.00 | -1.09% |
-| 10 | `8058.T` | Mitsubishi Corp. | 5,055.00 | -1.02% |
-| 11 | `3402.T` | Toray Industries, Inc. | 1,447.00 | -0.62% |
-| 12 | `6098.T` | Recruit Holdings Co., Ltd. | 16,290.00 | -0.58% |
-| 13 | `4684.T` | OBIC LTD | 6,757.00 | -0.57% |
-| 14 | `9602.T` | Toho Co., Ltd. | 1,878.00 | -0.53% |
-| 15 | `1802.T` | Obayashi Corp. | 3,580.00 | -0.53% |
+| 1 | `6479.T` | MinebeaMitsumi, Inc. | 3,630.00 | -4.65% |
+| 2 | `6525.T` | KOKUSAI ELECTRIC | 4,735.00 | -3.96% |
+| 3 | `6506.T` | Yaskawa Electric Corporation, Limited | 4,374.00 | -3.68% |
+| 4 | `6273.T` | SMC Corporation | 63,370.00 | -3.31% |
+| 5 | `4004.T` | Resonac Corp. | 14,180.00 | -3.08% |
+| 6 | `7013.T` | IHI Corp. | 2,703.00 | -2.84% |
+| 7 | `543A.T` | Archion Corp. | 286.00 | -2.72% |
+| 8 | `6503.T` | Mitsubishi Electric Corp. | 5,199.00 | -2.66% |
+| 9 | `5333.T` | NGK Insulators, Ltd. | 4,774.00 | -2.53% |
+| 10 | `6753.T` | Sharp Corporation | 469.00 | -2.49% |
+| 11 | `5631.T` | The Japan Steel Works, Ltd. | 5,421.00 | -2.46% |
+| 12 | `6976.T` | Taiyo Yuden Co., Ltd. | 7,421.00 | -2.45% |
+| 13 | `7201.T` | Nissan Motor Co., Ltd. | 281.30 | -2.39% |
+| 14 | `6981.T` | Murata Manufacturing Co., Ltd. | 5,219.00 | -2.25% |
+| 15 | `5801.T` | The Furukawa Electric Co., Ltd. | 1,973.00 | -2.23% |
